@@ -1,0 +1,120 @@
+# Privacy Policy
+
+**Lockscreen Feed**, Android app
+Effective date: 15 December 2026
+
+Lockscreen Feed draws tiles of information, such as prices, news or today's calendar events,
+on your lock-screen wallpaper. This policy explains what data the app handles, where that
+data goes, and how to delete it.
+
+## Summary
+
+- The developer does not collect, receive or store any of your data. The app has no
+  developer servers, no analytics, no advertising and no account.
+- To fill in AI tiles, the app sends the titles and prompts you wrote to the AI provider you
+  choose, OpenAI or Google Gemini, using your own API key.
+- Calendar events are read only if you add a calendar tile and allow access. They are never
+  sent to an AI provider or to the developer.
+- Your API keys are stored encrypted on your device.
+
+## Data the app handles
+
+### Tiles sent to the AI provider
+
+When AI tiles are updated, the app sends a request to the provider selected in Settings:
+OpenAI (`api.openai.com`) or Google Gemini (`generativelanguage.googleapis.com`). The request
+contains:
+
+- the title and prompt of each AI tile being updated
+- your phone's current date, time and time zone
+- for tiles with a page link, the link and the text of that page
+
+If you turn on web search for a tile, the provider may search the web to answer it. Don't put
+anything in a tile's title or prompt that you don't want to send to the provider.
+
+Updates run when you ask for one and, if *Update automatically* is on, in the background on
+the schedule you set. You can turn automatic updates off in Settings. Without an API key,
+the providers can't fill in any tile.
+
+These requests go directly from your device to the provider, under your own API key. The
+developer never sees them. The provider's handling of this data is covered by its own terms
+and privacy policy:
+
+- OpenAI: <https://openai.com/policies/privacy-policy>
+- Google: <https://policies.google.com/privacy> and the Gemini API terms,
+  <https://ai.google.dev/gemini-api/terms>
+
+### Web pages you link
+
+If you give a tile a page link, the app downloads that page directly from its website, when you
+tap Check and on each update. Like any visit, this shows the website your IP address. The app
+sends no cookies or login.
+
+### Calendar events (optional)
+
+If you add a calendar tile and allow calendar access, the app reads today's events from the
+calendars on your phone and shows their titles and start times on the wallpaper. The app only
+reads your calendar; it never changes it. Events are not sent to an AI provider or to the
+developer.
+
+Anyone who can see your lock screen can read what is on the wallpaper, including event
+titles. The most recent events shown are saved on your device and may be part of your Android
+backup, as described below. You can withdraw access at any time in Android's app settings.
+
+### Background photo (optional)
+
+If you choose a background photo, the app keeps its own resized copy in its private storage.
+The app can't see any other photos. The photo is not sent to an AI provider or to the developer.
+
+### API keys
+
+Your API keys are stored in Android's EncryptedSharedPreferences, protected by a key in the
+Android Keystore. They are excluded from Android backups and device transfers. Each key is sent
+only to the provider it belongs to.
+
+### App data on your device
+
+Your layout, tile titles and prompts, settings, background photo and the text last shown in
+each tile are stored in the app's private storage. If Android backup is on for your device,
+this data, including the calendar events last shown, may be included in your Google account
+backup or copied when you move to a new phone. API keys are never included.
+
+## Permissions
+
+- **Internet and network state:** to contact the AI provider and linked pages, and to follow the
+  *Wi-Fi only* setting.
+- **Set wallpaper:** to update your lock screen.
+- **Calendar (read only):** asked for only when you use a calendar tile.
+
+## What the app does not do
+
+- It does not sell your data, or share it with anyone other than the AI provider you choose.
+- It does not use analytics, crash reporting or advertising SDKs.
+- It does not request location, contacts, camera, microphone or storage permissions.
+
+## Security
+
+API keys and AI requests are sent only over HTTPS.
+
+## Keeping and deleting your data
+
+- Deleting a tile removes its title and prompt from the app. Its last text is cleared at the
+  next update.
+- Removing the background photo deletes the app's copy.
+- Uninstalling the app, or clearing its storage in Android's settings, deletes everything it
+  stored on your device. The current wallpaper stays until you change it.
+- Android backups can be deleted in your Google account's backup settings.
+- To remove data from OpenAI or Google, use the data controls of your account with them.
+
+## Children
+
+The app is not directed at children and is not meant for users under 18.
+
+## Changes
+
+If this policy changes, the updated version will be published at this address and the
+effective date above will change.
+
+## Contact
+
+Questions about this policy: Milan Lazarević, <milan.lazarevic.dev@gmail.com>
