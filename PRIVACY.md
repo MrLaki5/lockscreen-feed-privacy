@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **Lockscreen Feed**, Android app
-Effective date: 15 December 2026
+Effective date: 16 December 2026
 
 Lockscreen Feed draws tiles of information, such as prices, news or today's calendar events,
 on your lock-screen wallpaper. This policy explains what data the app handles, where that
@@ -13,6 +13,8 @@ data goes, and how to delete it.
   developer servers, no analytics, no advertising and no account.
 - To fill in AI tiles, the app sends the titles and prompts you wrote to the AI provider you
   choose, OpenAI or Google Gemini, using your own API key.
+- Once you add an API key, the example tiles in a new install download public data from
+  Open-Meteo, Frankfurter and NASA. This shows those services your IP address.
 - Calendar events are read only if you add a calendar tile and allow access. They are never
   sent to an AI provider or to the developer.
 - Your API keys are stored encrypted on your device.
@@ -27,7 +29,7 @@ contains:
 
 - the title and prompt of each AI tile being updated
 - your phone's current date, time and time zone
-- for tiles with a page link, the link and the text of that page
+- for tiles with a page link, including the example tiles, the link and text from that page
 
 If you turn on web search for a tile, the provider may search the web to answer it. Don't put
 anything in a tile's title or prompt that you don't want to send to the provider.
@@ -44,11 +46,31 @@ and privacy policy:
 - Google: <https://policies.google.com/privacy> and the Gemini API terms,
   <https://ai.google.dev/gemini-api/terms>
 
+### Example tiles and their data sources
+
+A new install starts with example tiles. Some of them already have a link, so the app downloads
+public data from these services without you adding a link yourself:
+
+- **Open-Meteo** (`api.open-meteo.com`): weather and moon phase for London. The app doesn't use
+  your location. Terms and privacy: <https://open-meteo.com/en/terms>
+- **Frankfurter** (`api.frankfurter.dev`): exchange rates. Website: <https://frankfurter.dev/>
+- **NASA** (`www.nasa.gov`): the Image of the Day feed. Privacy policy:
+  <https://www.nasa.gov/privacy/>
+
+Updates download nothing from these services until you add an API key. After that, the app
+downloads from them on each update. It also does so if you tap Check on an example tile's link,
+with or without a key. As with any page you link, each service sees your IP address and the
+technical details described below.
+
+To stop these downloads, delete the example tiles or change their links. Turning off
+*Update automatically* stops the background ones.
+
 ### Web pages you link
 
 If you give a tile a page link, the app downloads that page directly from its website, when you
-tap Check and on each update. Like any visit, this shows the website your IP address. The app
-sends no cookies or login.
+tap Check and on each update. Like any visit, this shows the website your IP address. The
+request also includes a general browser description, which is the same for every user and
+doesn't identify your phone. The app sends no cookies or login.
 
 ### Calendar events (optional)
 
@@ -81,14 +103,15 @@ backup or copied when you move to a new phone. API keys are never included.
 
 ## Permissions
 
-- **Internet and network state:** to contact the AI provider and linked pages, and to follow the
-  *Wi-Fi only* setting.
+- **Internet and network state:** to contact the AI provider, the example tiles' data
+  sources and pages you link, and to follow the *Wi-Fi only* setting.
 - **Set wallpaper:** to update your lock screen.
 - **Calendar (read only):** asked for only when you use a calendar tile.
 
 ## What the app does not do
 
-- It does not sell your data, or share it with anyone other than the AI provider you choose.
+- It does not sell your data. Your prompts go only to the AI provider you choose. Data sources
+  and linked websites see only the download requests described above.
 - It does not use analytics, crash reporting or advertising SDKs.
 - It does not request location, contacts, camera, microphone or storage permissions.
 
