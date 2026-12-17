@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **Lockscreen Feed**, Android app
-Effective date: 16 December 2026
+Effective date: 17 December 2026
 
 Lockscreen Feed draws tiles of information, such as prices, news or today's calendar events,
 on your lock-screen wallpaper. This policy explains what data the app handles, where that
@@ -14,7 +14,8 @@ data goes, and how to delete it.
 - To fill in AI tiles, the app sends the titles and prompts you wrote to the AI provider you
   choose, OpenAI or Google Gemini, using your own API key.
 - Once you add an API key, the example tiles in a new install download public data from
-  Open-Meteo, Frankfurter and NASA. This shows those services your IP address.
+  Open-Meteo, Frankfurter and NASA. Tiles you add from the tile library may also use
+  Wikipedia. This shows those services your IP address.
 - Calendar events are read only if you add a calendar tile and allow access. They are never
   sent to an AI provider or to the developer.
 - Your API keys are stored encrypted on your device.
@@ -29,7 +30,7 @@ contains:
 
 - the title and prompt of each AI tile being updated
 - your phone's current date, time and time zone
-- for tiles with a page link, including the example tiles, the link and text from that page
+- for tiles with a page link, including example and library tiles, the link and text from that page
 
 If you turn on web search for a tile, the provider may search the web to answer it. Don't put
 anything in a tile's title or prompt that you don't want to send to the provider.
@@ -46,23 +47,32 @@ and privacy policy:
 - Google: <https://policies.google.com/privacy> and the Gemini API terms,
   <https://ai.google.dev/gemini-api/terms>
 
-### Example tiles and their data sources
+### Example and library tiles and their data sources
 
-A new install starts with example tiles. Some of them already have a link, so the app downloads
-public data from these services without you adding a link yourself:
+A new install starts with example tiles, and you can add more from the tile library. Some of
+them already have a link, so the app downloads public data from these services without you
+adding a link yourself:
 
-- **Open-Meteo** (`api.open-meteo.com`): weather and moon phase for London. The app doesn't use
-  your location. Terms and privacy: <https://open-meteo.com/en/terms>
+- **Open-Meteo** (`api.open-meteo.com` and `air-quality-api.open-meteo.com`): weather, moon
+  phase, sunrise and sunset, air quality and pollen. The app doesn't use your location. These
+  tiles are set to London unless you pick another city in the tile library or change a tile's
+  link, and Open-Meteo receives the coordinates of that place. Terms and privacy: <https://open-meteo.com/en/terms>
 - **Frankfurter** (`api.frankfurter.dev`): exchange rates. Website: <https://frankfurter.dev/>
 - **NASA** (`www.nasa.gov`): the Image of the Day feed. Privacy policy:
   <https://www.nasa.gov/privacy/>
+- **Wikipedia** (`en.wikipedia.org`): events that happened on today's date. Privacy policy:
+  <https://foundation.wikimedia.org/wiki/Policy:Privacy_policy>
+
+The air quality, sunrise and sunset, and Wikipedia tiles are not in a new install. The app
+contacts Wikipedia and the air quality service only if you add those tiles. Looking through
+the tile library downloads nothing from any of these services.
 
 Updates download nothing from these services until you add an API key. After that, the app
-downloads from them on each update. It also does so if you tap Check on an example tile's link,
-with or without a key. As with any page you link, each service sees your IP address and the
-technical details described below.
+downloads from them on each update. It also does so if you tap Check on one of these tiles'
+links, with or without a key. As with any page you link, each service sees your IP address and
+the technical details described below.
 
-To stop these downloads, delete the example tiles or change their links. Turning off
+To stop these downloads, delete the tiles or change their links. Turning off
 *Update automatically* stops the background ones.
 
 ### Web pages you link
@@ -103,8 +113,8 @@ backup or copied when you move to a new phone. API keys are never included.
 
 ## Permissions
 
-- **Internet and network state:** to contact the AI provider, the example tiles' data
-  sources and pages you link, and to follow the *Wi-Fi only* setting.
+- **Internet and network state:** to contact the AI provider, the data sources of example and
+  library tiles and pages you link, and to follow the *Wi-Fi only* setting.
 - **Set wallpaper:** to update your lock screen.
 - **Calendar (read only):** asked for only when you use a calendar tile.
 
