@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **Lockscreen Feed**, Android app
-Effective date: 17 December 2026
+Effective date: 23 December 2026
 
 Lockscreen Feed draws tiles of information, such as prices, news or today's calendar events,
 on your lock-screen wallpaper. This policy explains what data the app handles, where that
@@ -31,6 +31,8 @@ contains:
 - the title and prompt of each AI tile being updated
 - your phone's current date, time and time zone
 - for tiles with a page link, including example and library tiles, the link and text from that page
+- for tiles with *Remember between updates* on, the notes the AI wrote for that tile on its
+  earlier updates, such as values it showed before
 
 If you turn on web search for a tile, the provider may search the web to answer it. Don't put
 anything in a tile's title or prompt that you don't want to send to the provider.
@@ -106,9 +108,9 @@ only to the provider it belongs to.
 
 ### App data on your device
 
-Your layout, tile titles and prompts, settings, background photo and the text last shown in
-each tile are stored in the app's private storage. If Android backup is on for your device,
-this data, including the calendar events last shown, may be included in your Google account
+Your layout, tile titles and prompts, settings, background photo, the text last shown in
+each tile and the AI's notes for tiles that remember between updates are stored in the app's
+private storage. If Android backup is on for your device, this data, including the calendar events last shown, may be included in your Google account
 backup or copied when you move to a new phone. API keys are never included.
 
 ## Permissions
@@ -131,8 +133,10 @@ API keys and AI requests are sent only over HTTPS.
 
 ## Keeping and deleting your data
 
-- Deleting a tile removes its title and prompt from the app. Its last text is cleared at the
-  next update.
+- Deleting a tile removes its title and prompt from the app. Its last text and notes are
+  cleared at the next update.
+- A tile's notes are deleted when you tap *Clear* under them, turn off *Remember between
+  updates* or change what the tile asks for.
 - Removing the background photo deletes the app's copy.
 - Uninstalling the app, or clearing its storage in Android's settings, deletes everything it
   stored on your device. The current wallpaper stays until you change it.
