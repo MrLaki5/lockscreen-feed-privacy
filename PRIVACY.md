@@ -110,8 +110,9 @@ only to the provider it belongs to.
 
 Your layout, tile titles and prompts, settings, background photo, the text last shown in
 each tile and the AI's notes for tiles that remember between updates are stored in the app's
-private storage. If Android backup is on for your device, this data, including the calendar events last shown, may be included in your Google account
-backup or copied when you move to a new phone. API keys are never included.
+private storage. If Android backup is on for your device, this data, including the calendar
+events last shown, may be included in your Google account backup or copied when you move to
+a new phone. API keys are never included.
 
 ## Permissions
 
